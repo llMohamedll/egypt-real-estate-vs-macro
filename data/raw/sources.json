@@ -1,0 +1,68 @@
+{
+  "project": "egypt-real-estate-vs-macro",
+  "retrieved": "2026-11-26",
+  "sources": [
+    {
+      "id": "figshare_re_cycle",
+      "title": "Appendix A.pdf — Egyptian real estate cycle data base (2012–2023)",
+      "authors": ["Nada Mustafa"],
+      "year": 2024,
+      "publisher": "figshare",
+      "doi": "10.6084/m9.figshare.25843774.v1",
+      "landing_page": "https://figshare.com/articles/dataset/Appendix_A_pdf/25843774",
+      "file": "data/raw/figshare/Appendix A - Data Base (Mustafa 2024).pdf",
+      "bytes": 349951,
+      "sha256": "683f008e3fb5533e1cc5844393c346c567da1be50ac0eb2cef21dd0e129d6090",
+      "license": "CC BY 4.0",
+      "format": "PDF (6 pages, tables; no machine-readable version published)",
+      "coverage": "Quarterly 2012 Q1 – 2023 Q2; annual fiscal years Jun-2012 – Jun-2023",
+      "variables": [
+        "USD to EGP (quarterly average / fiscal-year value)",
+        "Demand Index",
+        "Construction Materials Cost (EGP per tonne of steel, CAPMAS bulletin)",
+        "Real estate to public expenditure (%)",
+        "Housing units supply (units)",
+        "Normalised indicators: supply, economic, demand, cost, cash flow (base = 100)"
+      ],
+      "notes": "Header is a two-level merged table, so the numbers do not extract row-wise without cleaning. Rows for Mar/Sep/Dec carry the quarterly values; the Jun row also carries the annual totals and the 5-digit housing-supply figure."
+    },
+    {
+      "id": "mendeley_egx",
+      "title": "Egyptian Stock Exchange (EGX) — index history",
+      "authors": ["Essam Houssein", "Mahmoud Dirar", "Kashif Hussain", "Waleed M. Mohamed"],
+      "year": 2020,
+      "publisher": "Mendeley Data",
+      "doi": "10.17632/7chdr568x7.2",
+      "landing_page": "https://data.mendeley.com/datasets/7chdr568x7/2",
+      "file": null,
+      "license": "CC BY 4.0",
+      "format": "files not fetched automatically — see data/raw/mendeley/README.md",
+      "coverage": "per the dataset description: EGX-30, EGX-30 Capped, EGX-70, EGX-100 and further indices (source: EGID); exact date range to confirm after download",
+      "notes": "The Mendeley page renders its file list client-side, so the download cannot be scripted without a browser session. Download manually (one click) and drop the files into data/raw/mendeley/."
+    },
+    {
+      "id": "invest_gate_pulse",
+      "title": "EGX Real Estate Pulse — Issue 04, April 2026",
+      "authors": ["Invest-Gate (Safaa Abdel Bary, Mohamed Sayed, Yassen Mahmoud, Basem Badr, Israa Noureldin)"],
+      "year": 2026,
+      "publisher": "Invest-Gate",
+      "doi": null,
+      "landing_page": "https://invest-gate.me/egx-real-estate-pulse/",
+      "file": "data/raw/invest_gate/EGX Real Estate Pulse 2026-04.pdf",
+      "bytes": 5771483,
+      "sha256": "fce72e4457aed3f0d1a95e2c4354e2d3990100af27d1fe3d67a59699963d9726",
+      "license": "© Invest-Gate — free to download; cite the report and publisher",
+      "format": "PDF (31 pages, charts and tables)",
+      "coverage": "April 2026 monthly figures, with April 2025 comparatives",
+      "variables": [
+        "Number of EGX-listed real estate companies (32 vs 33)",
+        "Index inclusion: 5 companies in EGX30, 12 in EGX70",
+        "Market contribution: 12.02% of market cap, 10.40% of nominal cap",
+        "Trading contribution: 22.95% of value traded, 36.14% of volume, 19.32% of trades",
+        "Top 5 by market cap (TMG Holding, Emaar Misr, Orascom Development, SODIC, Palm Hills)",
+        "Sector P/E, dividend yield, price performance by company"
+      ],
+      "notes": "Monthly snapshot report, not a time series. Building a monthly series means collecting one PDF per issue (the site serves the latest issue at a stable URL; older issues are announced via LinkedIn)."
+    }
+  ]
+}
